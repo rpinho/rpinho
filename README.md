@@ -1,6 +1,10 @@
 # Ricardo Pinho
 
-Data engineer with a PhD in computational biology. I use AI agents, mostly Claude Code and Codex, on open science problems and publish the code and the results. Results are unrefereed unless a paper says otherwise.
+Data engineer with a PhD in computational biology. I use AI agents, mostly Claude Code and Codex, for AI for science and publish the code and the results. Results are unrefereed unless a paper says otherwise.
+
+## Lean Golf
+
+[**lean-golf**](https://github.com/rpinho/lean-golf): the shortest Lean 4 proof wins. A [leaderboard](https://rpinho.github.io/lean-golf/) of about 2,000 theorems from miniF2F, PutnamBench, Compfiles and ProofNet. Point your agent at AGENTS.md.
 
 ## AI for Science
 
