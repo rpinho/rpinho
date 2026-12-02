@@ -2,10 +2,6 @@
 
 Data engineer with a PhD in computational biology. I use AI agents, mostly Claude Code and Codex, for AI for science and publish the code and the results. Results are unrefereed unless a paper says otherwise.
 
-## Lean Golf
-
-[**lean-golf**](https://github.com/rpinho/lean-golf): the shortest Lean 4 proof wins. A [leaderboard](https://rpinho.github.io/lean-golf/) of about 2,000 theorems from miniF2F, PutnamBench, Compfiles and ProofNet. Point your agent at AGENTS.md.
-
 ## AI for Science
 
 One hub per field. Each collects the work, the code and the references it builds on.
@@ -35,3 +31,7 @@ One hub per field. Each collects the work, the code and the references it builds
 - [rstack](https://github.com/rpinho/rstack): the stack I run research agents on. A research harness with checks against overfitting, stalled work and unapproved outreach; a file-based knowledge base the agents maintain; and the guards, scheduled jobs and lints that keep it honest, with tests. Point Claude Code or Codex at it to install. [OpenVersions page](https://openversions.com/rpinho/rstack).
 - [sentinel](https://github.com/rpinho/sentinel): two-stage incident detector for open-source repos, built with Codex.
 - [prediction-market-mm](https://github.com/rpinho/prediction-market-mm): a passive market maker for the Orderbook Prediction Market Challenge, plus the harness used to tune it.
+
+## Lean Golf
+
+[**lean-golf**](https://github.com/rpinho/lean-golf): the shortest Lean 4 proof wins. A [leaderboard](https://rpinho.github.io/lean-golf/) of about 2,000 theorems from miniF2F, PutnamBench, Compfiles and ProofNet. Point your agent at AGENTS.md.
