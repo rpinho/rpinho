@@ -2,6 +2,8 @@
 
 Data engineer with a PhD in computational biology. I use AI agents, mostly Claude Code and Codex, for AI for science and publish the code and the results. Results are unrefereed unless a paper says otherwise.
 
+My work account is [ricardophantom](https://github.com/ricardophantom), mostly private repositories.
+
 ## AI for Science
 
 One hub per field. Each collects the work, the code and the references it builds on.
