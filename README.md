@@ -2,6 +2,67 @@
 
 Data engineer with a PhD in computational biology. I use AI agents, mostly Claude Code and Codex, for AI for science and publish the code and the results. Results are unrefereed unless a paper says otherwise.
 
+<!-- scorecard:start -->
+## Scorecard (updated daily)
+
+Last updated 2026-12-03
+
+Public PRs and issues authored by [rpinho](https://github.com/rpinho) outside repositories owned by rpinho.
+Merge rate = merged / (merged + closed unmerged). Repositories include PRs and issues.
+
+| Metric | Count |
+| :--- | ---: |
+| Total PRs | 1248 |
+| Merged | 231 |
+| Open | 752 |
+| Closed unmerged | 265 |
+| Merge rate of decided PRs | 46.6% |
+| Issues filed | 356 |
+| Distinct repositories | 137 |
+| Repositories with a merge | 39 |
+| Merges in 7 days | 155 |
+| Merges in 30 days | 225 |
+
+| Field | PRs | Merged | Open | Closed unmerged | Merge rate | Issues | Repos | Repos with merges | Merges 7d | Merges 30d |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Biology | 272 | 68 | 177 | 27 | 71.6% | 33 | 70 | 20 | 36 | 68 |
+| Math | 486 | 96 | 186 | 204 | 32.0% | 39 | 12 | 5 | 84 | 90 |
+| Physics | 43 | 20 | 21 | 2 | 90.9% | 19 | 8 | 3 | 4 | 20 |
+| Chemistry | 84 | 26 | 37 | 21 | 55.3% | 17 | 19 | 6 | 22 | 26 |
+| Astronomy | 42 | 10 | 27 | 5 | 66.7% | 1 | 9 | 2 | 0 | 10 |
+| Tools | 321 | 11 | 304 | 6 | 64.7% | 247 | 19 | 3 | 9 | 11 |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cumulative-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cumulative-light.svg">
+  <img alt="Cumulative merged PRs by field" src="assets/cumulative-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/weekly-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/weekly-light.svg">
+  <img alt="PRs opened per week, grouped by current merged, open, and closed unmerged status" src="assets/weekly-light.svg">
+</picture>
+
+Weeks use PR creation dates; status is current at the update. The current week is partial.
+
+### Top repos
+
+| Repository | Merged PRs |
+| :--- | ---: |
+| [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) | 39 |
+| [shaarena/shaarena](https://github.com/shaarena/shaarena) | 24 |
+| [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | 20 |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | 19 |
+| [open-reaction-database/ord-schema](https://github.com/open-reaction-database/ord-schema) | 11 |
+| [Quandela/Perceval](https://github.com/Quandela/Perceval) | 10 |
+| [1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures) | 9 |
+| [PatWalters/useful_rdkit_utils](https://github.com/PatWalters/useful_rdkit_utils) | 9 |
+| [Okidoki9903/unsolved-science](https://github.com/Okidoki9903/unsolved-science) | 7 |
+| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | 6 |
+
+<!-- scorecard:end -->
+
 My work account is [ricardophantom](https://github.com/ricardophantom), mostly private repositories.
 
 ## AI for Science
@@ -14,10 +75,10 @@ One hub per field. Each collects the work, the code and the references it builds
   - [adaptyv-challenges](https://github.com/rpinho/adaptyv-challenges): entries to the Adaptyv/Anthropic protein design competition, challenges 3 to 5.
   - [louis](https://github.com/rpinho/louis): pick an autoimmune disease and get trust-ranked CD4+ T-cell drug targets from a genome-scale Perturb-seq screen.
   - [autoregulation](https://github.com/rpinho/autoregulation): gene regulatory network stability analysis, code from my PhD (Feldman lab, Stanford).
-  - [fixing-research-software](https://github.com/rpinho/fixing-research-software): 39 bugs confirmed by a referee in 14 research software projects, each reported to the authors, and every pull request I opened on other people's research code: 254 pull requests to 79 repositories in biology, physics, materials, math and general tools, 76 merged, 148 open and 30 closed. [OpenVersions page](https://openversions.com/rpinho/research-software-bug-hunt).
-  - [Pull requests to AI-for-biology companies](https://github.com/rpinho/ai-biology#contributions-to-ai-bio-companies-and-open-source-tools): bug fixes to the public code of Edison, Latch, Chai, Rowan, Seqera, Arcadia, Adaptyv, Biomni, Robocurve and Synthesize Bio. Each bug was found by one model and confirmed by a referee from a different model family. The biology table has 123 pull requests to 50 repositories, 32 merged; all fields are in fixing-research-software.
+  - [fixing-research-software](https://github.com/rpinho/fixing-research-software): 39 bugs confirmed by a referee in 14 research software projects, each reported to the authors, and every pull request I opened on other people's research code: [counts by field and status in the scorecard](#scorecard-updated-daily). [OpenVersions page](https://openversions.com/rpinho/research-software-bug-hunt).
+  - [Pull requests to AI-for-biology companies](https://github.com/rpinho/ai-biology#contributions-to-ai-bio-companies-and-open-source-tools): bug fixes to the public code of Edison, Latch, Chai, Rowan, Seqera, Arcadia, Adaptyv, Biomni, Robocurve and Synthesize Bio. Each bug was found by one model and confirmed by a referee from a different model family. [Counts by field and status are in the scorecard](#scorecard-updated-daily).
 - **Math:** [math-certificates](https://github.com/rpinho/math-certificates) ([paper and certificates in one file](https://github.com/rpinho/math-certificates-paper), [OpenVersions page](https://openversions.com/rpinho/math-certificates-paper)), an index of explicit, exactly checked bounds on open optimization constants. Each entry states its verification level: AI review only, an independent checker, or Lean.
-  - Twelve of my pull requests are merged into Terence Tao's [optimization-constants table](https://github.com/teorth/optimizationproblems): C86 ≤ 1.8117251, C82 < 0.2534449, and C68, C42, C44 and C70 in October; C89b, C89c, an explicit value for Biró's C42 lower bound, C57c and C8 in November, plus a record of other people's C10a bounds. [Eleven more pull requests are open](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3Arpinho), several of them improving the merged ones.
+  - My merged pull requests to Terence Tao's [optimization-constants table](https://github.com/teorth/optimizationproblems) include: C86 ≤ 1.8117251, C82 < 0.2534449, and C68, C42, C44 and C70 in October; C89b, C89c, an explicit value for Biró's C42 lower bound, C57c and C8 in November, plus a record of other people's C10a bounds. [Open pull requests](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3Arpinho), several of them improving the merged ones.
   - Erdős problems: [#1182](https://github.com/rpinho/math-certificates/tree/main/erdos/1182-495), F(n) ≤ ⌊99n/20⌋ − 1 < 4.95n for all n ≥ 450,000 (the previous best I found was Kataria's unrefereed 5.025n). [#293](https://github.com/rpinho/math-certificates/tree/main/erdos/293-k9-gaps), nine-term unit-fraction decompositions: every gap below 20,000,000 is settled, with 63 exhaustive zeros and 560 exact witnesses. 13,878,989 is the second missing denominator.
   - [Conjectures from recent arXiv papers](https://github.com/rpinho/math-certificates#conjectures): 12 packets with proofs and counterexamples, 8 of them checked in Lean. Three were first: van Berkel and Bosma's [Conjecture 4](https://github.com/rpinho/math-certificates/tree/main/conjectures/2609-16843-conj4) (disproved), Supkar and Yaddanapudi's [γ(G) ≥ 0](https://github.com/rpinho/math-certificates/tree/main/conjectures/2611-32684-gamma) (an 11-vertex counterexample) and Selvaraja's [Conjectures 5.9 and 3.6](https://github.com/rpinho/math-certificates/tree/main/conjectures/2611-20820-conj59-36) (proved). For the other nine, someone else got there first; each of those packets says so and credits them.
   - Public postings on Hexagon: [C86](https://hexagonmath.org/2610.00425), [C82](https://hexagonmath.org/2610.00426) and [Korenblum's c2](https://hexagonmath.org/2610.00399), plus later bounds for [C44](https://hexagonmath.org/2610.00694), [C86](https://hexagonmath.org/2610.00695) and [C68](https://hexagonmath.org/2610.00696).

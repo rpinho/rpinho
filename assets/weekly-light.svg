@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="324pt" viewBox="0 0 720 324" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Profile scorecard</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324 
+L 720 324 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36.328365 294.970073 
+L 716.99976 294.970073 
+L 716.99976 53.589615 
+L 36.328365 53.589615 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="131.202221" y="305.627885" transform="rotate(-0 131.202221 305.627885)">15</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="325.288328" y="305.627885" transform="rotate(-0 325.288328 305.627885)">Nov</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="485.123946" y="305.627885" transform="rotate(-0 485.123946 305.627885)">15</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="667.793223" y="305.627885" transform="rotate(-0 667.793223 305.627885)">Dec</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="376.664062" y="318.895072" transform="rotate(-0 376.664062 318.895072)">Week starting Monday (UTC)</text>
+    </g>
+    <g id="text_6">
+     <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="716.99976" y="317.773197" transform="rotate(-0 716.99976 317.773197)">2026-Dec</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <path d="M 36.328365 294.970073 
+L 716.99976 294.970073 
+" clip-path="url(#p818990a962)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_7">
+      <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="32.828365" y="298.548979" transform="rotate(-0 32.828365 298.548979)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <path d="M 36.328365 240.494682 
+L 716.99976 240.494682 
+" clip-path="url(#p818990a962)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="32.828365" y="244.073588" transform="rotate(-0 32.828365 244.073588)">150</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <path d="M 36.328365 186.019291 
+L 716.99976 186.019291 
+" clip-path="url(#p818990a962)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_9">
+      <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="32.828365" y="189.598197" transform="rotate(-0 32.828365 189.598197)">300</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <path d="M 36.328365 131.5439 
+L 716.99976 131.5439 
+" clip-path="url(#p818990a962)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_10">
+      <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="32.828365" y="135.122806" transform="rotate(-0 32.828365 135.122806)">450</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13">
+      <path d="M 36.328365 77.068509 
+L 716.99976 77.068509 
+" clip-path="url(#p818990a962)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_11">
+      <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="32.828365" y="80.647415" transform="rotate(-0 32.828365 80.647415)">600</text>
+     </g>
+    </g>
+    <g id="text_12">
+     <text style="fill: #666666; font: 10px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="10.158053" y="174.279844" transform="rotate(-90 10.158053 174.279844)">PRs opened</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 67.267974 294.970073 
+L 85.534902 294.970073 
+L 85.534902 294.243734 
+L 67.267974 294.243734 
+z
+" clip-path="url(#p818990a962)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 147.185783 294.970073 
+L 165.45271 294.970073 
+L 165.45271 293.517395 
+L 147.185783 293.517395 
+z
+" clip-path="url(#p818990a962)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 227.103592 294.970073 
+L 245.370519 294.970073 
+L 245.370519 293.154226 
+L 227.103592 293.154226 
+z
+" clip-path="url(#p818990a962)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 307.0214 294.970073 
+L 325.288328 294.970073 
+L 325.288328 292.427888 
+L 307.0214 292.427888 
+z
+" clip-path="url(#p818990a962)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 386.939209 294.970073 
+L 405.206137 294.970073 
+L 405.206137 293.517395 
+L 386.939209 293.517395 
+z
+" clip-path="url(#p818990a962)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 466.857018 294.970073 
+L 485.123946 294.970073 
+L 485.123946 269.548223 
+L 466.857018 269.548223 
+z
+" clip-path="url(#p818990a962)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 546.774827 294.970073 
+L 565.041755 294.970073 
+L 565.041755 276.08527 
+L 546.774827 276.08527 
+z
+" clip-path="url(#p818990a962)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 626.692636 294.970073 
+L 644.959564 294.970073 
+L 644.959564 263.374346 
+L 626.692636 263.374346 
+z
+" clip-path="url(#p818990a962)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 87.818268 294.970073 
+L 106.085195 294.970073 
+L 106.085195 294.970073 
+L 87.818268 294.970073 
+z
+" clip-path="url(#p818990a962)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 167.736076 294.970073 
+L 186.003004 294.970073 
+L 186.003004 294.970073 
+L 167.736076 294.970073 
+z
+" clip-path="url(#p818990a962)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 247.653885 294.970073 
+L 265.920813 294.970073 
+L 265.920813 294.970073 
+L 247.653885 294.970073 
+z
+" clip-path="url(#p818990a962)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 327.571694 294.970073 
+L 345.838622 294.970073 
+L 345.838622 294.606903 
+L 327.571694 294.606903 
+z
+" clip-path="url(#p818990a962)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 407.489503 294.970073 
+L 425.756431 294.970073 
+L 425.756431 293.154226 
+L 407.489503 293.154226 
+z
+" clip-path="url(#p818990a962)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 487.407312 294.970073 
+L 505.67424 294.970073 
+L 505.67424 261.19533 
+L 487.407312 261.19533 
+z
+" clip-path="url(#p818990a962)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 567.325121 294.970073 
+L 585.592049 294.970073 
+L 585.592049 287.706687 
+L 567.325121 287.706687 
+z
+" clip-path="url(#p818990a962)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 647.24293 294.970073 
+L 665.509857 294.970073 
+L 665.509857 65.083923 
+L 647.24293 65.083923 
+z
+" clip-path="url(#p818990a962)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 108.368561 294.970073 
+L 126.635489 294.970073 
+L 126.635489 294.970073 
+L 108.368561 294.970073 
+z
+" clip-path="url(#p818990a962)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 188.28637 294.970073 
+L 206.553298 294.970073 
+L 206.553298 294.970073 
+L 188.28637 294.970073 
+z
+" clip-path="url(#p818990a962)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 268.204179 294.970073 
+L 286.471107 294.970073 
+L 286.471107 293.517395 
+L 268.204179 293.517395 
+z
+" clip-path="url(#p818990a962)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 348.121988 294.970073 
+L 366.388916 294.970073 
+L 366.388916 293.517395 
+L 348.121988 293.517395 
+z
+" clip-path="url(#p818990a962)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 428.039797 294.970073 
+L 446.306725 294.970073 
+L 446.306725 294.243734 
+L 428.039797 294.243734 
+z
+" clip-path="url(#p818990a962)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 507.957606 294.970073 
+L 526.224533 294.970073 
+L 526.224533 284.074994 
+L 507.957606 284.074994 
+z
+" clip-path="url(#p818990a962)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 587.875415 294.970073 
+L 606.142342 294.970073 
+L 606.142342 274.269424 
+L 587.875415 274.269424 
+z
+" clip-path="url(#p818990a962)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 667.793223 294.970073 
+L 686.060151 294.970073 
+L 686.060151 233.957635 
+L 667.793223 233.957635 
+z
+" clip-path="url(#p818990a962)" style="fill: #00b894"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 36.328365 294.970073 
+L 716.99976 294.970073 
+" style="fill: none; stroke: #c2c2c2; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="fill: #191919; font: 12px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="36.328365" y="11.589615" transform="rotate(-0 36.328365 11.589615)">PRs opened per week by current status</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_28">
+     <path d="M 44.428365 41.181592 
+L 62.428365 41.181592 
+L 62.428365 34.881592 
+L 44.428365 34.881592 
+z
+" style="fill: #257de0"/>
+    </g>
+    <g id="text_14">
+     <text style="fill: #666666; font: 9px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="69.628365" y="41.181592" transform="rotate(-0 69.628365 41.181592)">Merged</text>
+    </g>
+    <g id="patch_29">
+     <path d="M 118.141177 41.181592 
+L 136.141177 41.181592 
+L 136.141177 34.881592 
+L 118.141177 34.881592 
+z
+" style="fill: #f47230"/>
+    </g>
+    <g id="text_15">
+     <text style="fill: #666666; font: 9px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="143.341177" y="41.181592" transform="rotate(-0 143.341177 41.181592)">Still open</text>
+    </g>
+    <g id="patch_30">
+     <path d="M 198.363521 41.181592 
+L 216.363521 41.181592 
+L 216.363521 34.881592 
+L 198.363521 34.881592 
+z
+" style="fill: #00b894"/>
+    </g>
+    <g id="text_16">
+     <text style="fill: #666666; font: 9px 'system-ui', '-apple-system', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="223.563521" y="41.181592" transform="rotate(-0 223.563521 41.181592)">Closed unmerged</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p818990a962">
+   <rect x="36.328365" y="53.589615" width="680.671395" height="241.380457"/>
+  </clipPath>
+ </defs>
+</svg>
