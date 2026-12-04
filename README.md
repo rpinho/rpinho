@@ -12,16 +12,16 @@ Merge rate = merged / (merged + closed unmerged). Repositories include PRs and i
 
 | Metric | Count |
 | :--- | ---: |
-| Total PRs | 1248 |
 | Merged | 231 |
-| Open | 752 |
-| Closed unmerged | 265 |
-| Merge rate of decided PRs | 46.6% |
-| Issues filed | 356 |
-| Distinct repositories | 137 |
 | Repositories with a merge | 39 |
-| Merges in 7 days | 155 |
 | Merges in 30 days | 225 |
+| Merges in 7 days | 155 |
+| Total PRs | 1,249 |
+| Open | 753 |
+| Closed unmerged | 265 |
+| Merge rate | 46.6% |
+| Issues | 357 |
+| Distinct repositories | 137 |
 
 | Field | PRs | Merged | Open | Closed unmerged | Merge rate | Issues | Repos | Repos with merges | Merges 7d | Merges 30d |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -30,21 +30,13 @@ Merge rate = merged / (merged + closed unmerged). Repositories include PRs and i
 | Physics | 43 | 20 | 21 | 2 | 90.9% | 19 | 8 | 3 | 4 | 20 |
 | Chemistry | 84 | 26 | 37 | 21 | 55.3% | 17 | 19 | 6 | 22 | 26 |
 | Astronomy | 42 | 10 | 27 | 5 | 66.7% | 1 | 9 | 2 | 0 | 10 |
-| Tools | 321 | 11 | 304 | 6 | 64.7% | 247 | 19 | 3 | 9 | 11 |
+| Tools | 322 | 11 | 305 | 6 | 64.7% | 248 | 19 | 3 | 9 | 11 |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cumulative-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cumulative-light.svg">
-  <img alt="Cumulative merged PRs by field" src="assets/cumulative-light.svg">
-</picture>
+![Cumulative merged pull requests by field](assets/cumulative.svg)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/weekly-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/weekly-light.svg">
-  <img alt="PRs opened per week, grouped by current merged, open, and closed unmerged status" src="assets/weekly-light.svg">
-</picture>
+![Pull requests merged per week](assets/weekly.svg)
 
-Weeks use PR creation dates; status is current at the update. The current week is partial.
+Weeks use merge dates in UTC. The current week is partial.
 
 ### Top repos
 
