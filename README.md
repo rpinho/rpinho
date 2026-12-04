@@ -5,32 +5,32 @@ Data engineer with a PhD in computational biology. I use AI agents, mostly Claud
 <!-- scorecard:start -->
 ## Scorecard (updated daily)
 
-Last updated 2026-12-03
+Last updated 2026-12-04
 
 Public PRs and issues authored by [rpinho](https://github.com/rpinho) outside repositories owned by rpinho.
 Merge rate = merged / (merged + closed unmerged). Repositories include PRs and issues.
 
 | Metric | Count |
 | :--- | ---: |
-| Merged | 231 |
+| Merged | 236 |
 | Repositories with a merge | 39 |
-| Merges in 30 days | 225 |
-| Merges in 7 days | 155 |
-| Total PRs | 1,249 |
-| Open | 753 |
+| Merges in 30 days | 230 |
+| Merges in 7 days | 160 |
+| Total PRs | 1,345 |
+| Open | 844 |
 | Closed unmerged | 265 |
-| Merge rate | 46.6% |
-| Issues | 357 |
+| Merge rate | 47.1% |
+| Issues | 411 |
 | Distinct repositories | 137 |
 
 | Field | PRs | Merged | Open | Closed unmerged | Merge rate | Issues | Repos | Repos with merges | Merges 7d | Merges 30d |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Biology | 272 | 68 | 177 | 27 | 71.6% | 33 | 70 | 20 | 36 | 68 |
-| Math | 486 | 96 | 186 | 204 | 32.0% | 39 | 12 | 5 | 84 | 90 |
-| Physics | 43 | 20 | 21 | 2 | 90.9% | 19 | 8 | 3 | 4 | 20 |
-| Chemistry | 84 | 26 | 37 | 21 | 55.3% | 17 | 19 | 6 | 22 | 26 |
+| Math | 524 | 96 | 224 | 204 | 32.0% | 39 | 12 | 5 | 84 | 90 |
+| Physics | 43 | 25 | 16 | 2 | 92.6% | 19 | 8 | 3 | 9 | 25 |
+| Chemistry | 84 | 26 | 37 | 21 | 55.3% | 20 | 19 | 6 | 22 | 26 |
 | Astronomy | 42 | 10 | 27 | 5 | 66.7% | 1 | 9 | 2 | 0 | 10 |
-| Tools | 322 | 11 | 305 | 6 | 64.7% | 248 | 19 | 3 | 9 | 11 |
+| Tools | 380 | 11 | 363 | 6 | 64.7% | 299 | 19 | 3 | 9 | 11 |
 
 ![Cumulative merged pull requests by field](assets/cumulative.svg)
 
@@ -46,8 +46,8 @@ Weeks use merge dates in UTC. The current week is partial.
 | [shaarena/shaarena](https://github.com/shaarena/shaarena) | 24 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | 20 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | 19 |
+| [Quandela/Perceval](https://github.com/Quandela/Perceval) | 15 |
 | [open-reaction-database/ord-schema](https://github.com/open-reaction-database/ord-schema) | 11 |
-| [Quandela/Perceval](https://github.com/Quandela/Perceval) | 10 |
 | [1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures) | 9 |
 | [PatWalters/useful_rdkit_utils](https://github.com/PatWalters/useful_rdkit_utils) | 9 |
 | [Okidoki9903/unsolved-science](https://github.com/Okidoki9903/unsolved-science) | 7 |
