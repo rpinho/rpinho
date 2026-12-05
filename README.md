@@ -57,6 +57,10 @@ Weeks use merge dates in UTC. The current week is partial.
 
 My work account is [ricardophantom](https://github.com/ricardophantom), mostly private repositories.
 
+## arXiv author outreach
+
+Notes sent to authors of **at least 40 distinct preprints** (November 26 to December 5, 2026).
+
 ## AI for Science
 
 One hub per field. Each collects the work, the code and the references it builds on.
