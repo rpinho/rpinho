@@ -5,32 +5,32 @@ Data engineer with a PhD in computational biology. I use AI agents, mostly Claud
 <!-- scorecard:start -->
 ## Scorecard (updated daily)
 
-Last updated 2026-12-04
+Last updated 2026-12-05
 
 Public PRs and issues authored by [rpinho](https://github.com/rpinho) outside repositories owned by rpinho.
 Merge rate = merged / (merged + closed unmerged). Repositories include PRs and issues.
 
 | Metric | Count |
 | :--- | ---: |
-| Merged | 236 |
-| Repositories with a merge | 39 |
-| Merges in 30 days | 230 |
-| Merges in 7 days | 160 |
-| Total PRs | 1,345 |
-| Open | 844 |
-| Closed unmerged | 265 |
-| Merge rate | 47.1% |
-| Issues | 411 |
-| Distinct repositories | 137 |
+| Merged | 242 |
+| Repositories with a merge | 40 |
+| Merges in 30 days | 236 |
+| Merges in 7 days | 137 |
+| Total PRs | 1,416 |
+| Open | 906 |
+| Closed unmerged | 268 |
+| Merge rate | 47.5% |
+| Issues | 472 |
+| Distinct repositories | 140 |
 
 | Field | PRs | Merged | Open | Closed unmerged | Merge rate | Issues | Repos | Repos with merges | Merges 7d | Merges 30d |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Biology | 272 | 68 | 177 | 27 | 71.6% | 33 | 70 | 20 | 36 | 68 |
-| Math | 524 | 96 | 224 | 204 | 32.0% | 39 | 12 | 5 | 84 | 90 |
+| Biology | 272 | 69 | 176 | 27 | 71.9% | 33 | 70 | 21 | 30 | 69 |
+| Math | 556 | 100 | 249 | 207 | 32.6% | 42 | 12 | 5 | 67 | 94 |
 | Physics | 43 | 25 | 16 | 2 | 92.6% | 19 | 8 | 3 | 9 | 25 |
-| Chemistry | 84 | 26 | 37 | 21 | 55.3% | 20 | 19 | 6 | 22 | 26 |
+| Chemistry | 84 | 27 | 36 | 21 | 56.2% | 20 | 19 | 6 | 23 | 27 |
 | Astronomy | 42 | 10 | 27 | 5 | 66.7% | 1 | 9 | 2 | 0 | 10 |
-| Tools | 380 | 11 | 363 | 6 | 64.7% | 299 | 19 | 3 | 9 | 11 |
+| Tools | 419 | 11 | 402 | 6 | 64.7% | 357 | 22 | 3 | 8 | 11 |
 
 ![Cumulative merged pull requests by field](assets/cumulative.svg)
 
@@ -44,14 +44,14 @@ Weeks use merge dates in UTC. The current week is partial.
 | :--- | ---: |
 | [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) | 39 |
 | [shaarena/shaarena](https://github.com/shaarena/shaarena) | 24 |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | 22 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | 20 |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | 19 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | 15 |
-| [open-reaction-database/ord-schema](https://github.com/open-reaction-database/ord-schema) | 11 |
+| [open-reaction-database/ord-schema](https://github.com/open-reaction-database/ord-schema) | 12 |
 | [1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures) | 9 |
 | [PatWalters/useful_rdkit_utils](https://github.com/PatWalters/useful_rdkit_utils) | 9 |
 | [Okidoki9903/unsolved-science](https://github.com/Okidoki9903/unsolved-science) | 7 |
-| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | 6 |
+| [edemaine/topp](https://github.com/edemaine/topp) | 6 |
 
 <!-- scorecard:end -->
 
