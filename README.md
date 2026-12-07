@@ -55,7 +55,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 <!-- scorecard:end -->
 
-My work account is [ricardophantom](https://github.com/ricardophantom), mostly private repositories.
+## Day job throughput ([ricardophantom](https://github.com/ricardophantom))
+
+My work account is [ricardophantom](https://github.com/ricardophantom) (private repositories, public contribution counts enabled): **13,544 GitHub contributions in the last year** and **2,801 merged PRs over the last 13 completed weeks** (**215.5 merged PRs/week** average, **377** peak week).
+
+![Weekly work contributions on ricardophantom](assets/work-weekly.svg)
 
 ## arXiv author outreach
 
