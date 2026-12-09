@@ -1,6 +1,13 @@
 # Ricardo Pinho
 
-Data engineer with a PhD in computational biology. I use AI agents, mostly Claude Code and Codex, for AI for science and publish the code and the results. Results are unrefereed unless a paper says otherwise.
+Data engineer with a PhD in computational biology. I use AI agents (Gemini 4 Neon in Antigravity, Claude Code, and Codex) for open science and publish the code, null controls, and results. Results are unrefereed unless a paper says otherwise.
+
+## Recent Highlights (Dec 2026)
+
+- **Astronomy ([planet-hunt](https://github.com/rpinho/planet-hunt) · [Interactive 3D Explorer](https://rpinho.github.io/planet-hunt/)):** Unrefereed ESA Gaia DR4 candidates including two 5-star hierarchical quintuples (`SDSS J023012.18-010106.8` at 429 ly, independently reproduced on Gaia DR4 DataLink by [EmptySpaceLab](https://github.com/rubleseth/gaia-dr4-quintuple-verification), and `LDS 690` at 193 ly) plus a `1.4 M☉` dark companion candidate (`Gaia DR4 7785921009746688`, `e = 0.7288`).
+- **Math ([math-certificates](https://github.com/rpinho/math-certificates)):** Explicit, machine-checked bounds on open optimization constants (24 merged PRs into Terence Tao's [`teorth/optimizationproblems`](https://github.com/teorth/optimizationproblems)).
+- **Biology & Physics ([ai-biology](https://github.com/rpinho/ai-biology) · [ai-physics](https://github.com/rpinho/ai-physics)):** Adaptyv protein design, Arc Virtual Cell Challenge, open drug-target work, certified physics bounds, and refereed bug fixes in open-source scientific software.
+- **Agent Infrastructure ([rstack](https://github.com/rpinho/rstack)):** Bounded research harness, adversarial refereeing, egress/outreach lints, and architectural budget guardrails.
 
 <!-- scorecard:start -->
 ## Scorecard (updated daily)
