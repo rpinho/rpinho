@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1360" height="820" viewBox="0 0 1360 820" role="img" aria-labelledby="title desc">
-<title id="title">17 pull requests merged this week.</title><desc id="desc">PRs merged per Monday-start week by merge date; the current week is partial</desc>
+<title id="title">20 pull requests merged this week.</title><desc id="desc">PRs merged per Monday-start week by merge date; the current week is partial</desc>
 <rect width="1360" height="820" fill="#FBF7EF"/>
 <g fill="#2E5E3F" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.8"><text x="64" y="42">GITHUB CONTRIBUTIONS</text></g>
-<text x="64.0" y="99.0" fill="#1c1c28" font-family="Georgia" font-size="44" font-weight="700" text-anchor="start">17 pull requests merged this week.</text>
+<text x="64.0" y="99.0" fill="#1c1c28" font-family="Georgia" font-size="44" font-weight="700" text-anchor="start">20 pull requests merged this week.</text>
 <text x="64.0" y="200.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">PRs merged per Monday-start week by merge date; the current week is partial</text>
-<text x="64.0" y="226.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">Public contributions by rpinho outside owned repositories · Oct 18, 2026 to Dec 09, 2026 UTC</text>
+<text x="64.0" y="226.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">Public contributions by rpinho outside owned repositories · Oct 18, 2026 to Dec 10, 2026 UTC</text>
 <path d="M64 247H1296" stroke="#E5DFD3"/>
 <path d="M100 660.0H1030" stroke="#E5DFD3" stroke-width="0.7"/>
 <text x="84.0" y="665.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end">0</text>
@@ -28,9 +28,9 @@
 <text x="771.7" y="459.5" fill="#FBF7EF" font-family="Georgia" font-size="30" font-weight="700" text-anchor="middle">88</text>
 <rect x="839.9" y="320.0" width="70.3" height="340.0" rx="7" fill="#2f6f4f"/>
 <text x="875.0" y="357.0" fill="#FBF7EF" font-family="Georgia" font-size="30" font-weight="700" text-anchor="middle">126</text>
-<rect x="943.2" y="614.1" width="70.3" height="45.9" rx="7" fill="#2f6f4f"/>
-<text x="978.3" y="599.1" fill="#2f6f4f" font-family="Georgia" font-size="30" font-weight="700" text-anchor="middle">17</text>
-<text x="1088.0" y="349.0" fill="#2f6f4f" font-family="Georgia" font-size="36" font-weight="700" text-anchor="start">17</text>
+<rect x="943.2" y="606.0" width="70.3" height="54.0" rx="7" fill="#2f6f4f"/>
+<text x="978.3" y="643.0" fill="#FBF7EF" font-family="Georgia" font-size="30" font-weight="700" text-anchor="middle">20</text>
+<text x="1088.0" y="349.0" fill="#2f6f4f" font-family="Georgia" font-size="36" font-weight="700" text-anchor="start">20</text>
 <text x="1088.0" y="377.0" fill="#1c1c28" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">This week</text>
 <text x="1088.0" y="401.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Partial · UTC</text>
 <text x="151.7" y="690.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">Oct 12</text>
@@ -38,7 +38,7 @@
 <text x="565.0" y="690.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">Nov 09</text>
 <text x="771.7" y="690.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">Nov 23</text>
 <text x="978.3" y="690.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">Dec 07</text>
-<text x="64.0" y="741.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Source: GitHub public search · Snapshot 2026-12-09T12:32:12Z · n = 277 merged PRs</text>
+<text x="64.0" y="741.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Source: GitHub public search · Snapshot 2026-12-10T12:32:08Z · n = 280 merged PRs</text>
 <text x="64.0" y="764.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Merge timestamps in UTC · Excludes repositories owned by rpinho · Open and closed-unmerged PRs excluded</text>
 <text x="64.0" y="787.0" fill="#6b675c" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Weeks start Monday at 00:00 UTC · Latest week ends at the snapshot · Counts use merge dates, not PR creation dates</text>
 </svg>
