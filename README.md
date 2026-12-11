@@ -71,10 +71,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 ## Publications, Preprints & Verified DOIs
 
-All **18 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
+All **19 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-11 | Zenodo | An uncataloged ~1.1-1.4 km seamount off West Antarctica in public bathymetry grids (release v2) | [`10.5281/zenodo.25105098`](https://doi.org/10.5281/zenodo.25105098) |
 | 2026-12-11 | Zenodo | DECam Archival Off-Ecliptic Outer Solar System Discovery DISC1 (3-Opposition Scattered-Disk TNO, a = 72.09 AU) and 11.30-Year Precovery of 2026 GM21 | [`10.5281/zenodo.25075231`](https://doi.org/10.5281/zenodo.25075231) |
 | 2026-12-11 | Zenodo | Roman Space Telescope WFI Program 1083 Ecliptic Moving Solar System Objects (ROMAN-1083E) | [`10.5281/zenodo.25075226`](https://doi.org/10.5281/zenodo.25075226) |
 | 2026-12-11 | Zenodo | Project Hephaistos: NASA SPHEREx 0.75-5.0 um Spectrophotometry and Multi-Archive Vetting | [`10.5281/zenodo.25075224`](https://doi.org/10.5281/zenodo.25075224) |
