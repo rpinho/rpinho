@@ -71,10 +71,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 ## Publications, Preprints & Verified DOIs
 
-All **21 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
+All **22 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-11 | Zenodo | Candidate polyester hydrolases in marine sediment metagenomes: four pre-registered PETase/cutinase-family candidates from 6.5 million MGnify proteins (candidates, not assayed) | [`10.5281/zenodo.25108262`](https://doi.org/10.5281/zenodo.25108262) |
 | 2026-12-11 | Zenodo | Gaia DR4 dark-companion claims on Skydex: a scorecard of 84 WD/NS/BH claims (35 survive the amended battery, 18 with the type secure) | [`10.5281/zenodo.25107657`](https://doi.org/10.5281/zenodo.25107657) |
 | 2026-12-11 | Zenodo | Gaia DR4 'On/Off' and high-latitude dusty dippers: an all-sky search and one new candidate (release v3.2.1) | [`10.5281/zenodo.25106970`](https://doi.org/10.5281/zenodo.25106970) |
 | 2026-12-11 | Zenodo | An uncataloged ~1.1-1.4 km seamount off West Antarctica in public bathymetry grids (release v2) | [`10.5281/zenodo.25105098`](https://doi.org/10.5281/zenodo.25105098) |
