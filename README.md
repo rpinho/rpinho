@@ -73,10 +73,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 ## Publications, Preprints & Verified DOIs
 
-All **24 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
+All **25 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-12 | Zenodo | [Magnetic or true?](https://github.com/rpinho/wwi-loss-bearings-2026) A pre-registered test of WWI ship-loss bearings against 316 charted wrecks (frozen decision: no detectable effect; 1917-18 reports fit magnetic; no wreck named) | [`10.5281/zenodo.25127803`](https://doi.org/10.5281/zenodo.25127803) |
 | 2026-12-12 | Zenodo | [Did our AI agents report random numbers as data?](https://github.com/rpinho/agent-science-rng-self-audit) A self-audit of 17 open-science repos: no generated values reported as observations; five seed-dependent statistics now given as ranges | [`10.5281/zenodo.25127586`](https://doi.org/10.5281/zenodo.25127586) |
 | 2026-12-12 | Zenodo | [River Shadow](https://github.com/rpinho/river-shadow) · Identifying the 2017 and 2024 eclipse dates from USGS stream temperatures with local peak times supplied | [`10.5281/zenodo.25125212`](https://doi.org/10.5281/zenodo.25125212) |
 | 2026-12-11 | Zenodo | Candidate polyester hydrolases in marine sediment and soil metagenomes: pre-registered PETase/cutinase-family candidates from 23.5 million MGnify proteins (v3.0.1, candidates, not assayed) | [`10.5281/zenodo.25127538`](https://doi.org/10.5281/zenodo.25127538) |
