@@ -1,3 +1,5 @@
+![Open science with AI agents. Five-star schematic, Antarctic seamount depth profiles and a predicted protein backbone.](assets/open-science-header.png)
+
 # Ricardo Pinho
 
 **ORCID:** [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599) · **X:** [`@rpinho_sci`](https://x.com/rpinho_sci) · **Instagram:** [`@rpinho_sci`](https://instagram.com/rpinho_sci) · **TikTok:** [`@rpinho_sci`](https://tiktok.com/@rpinho_sci) · **Skydex:** [skydex.org](https://skydex.org) · **Hugging Face:** [`rpinho1`](https://huggingface.co/rpinho1) · **Zenodo:** [18 DOIs](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier:0009-0006-2744-2599)
