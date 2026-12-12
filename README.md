@@ -73,10 +73,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 ## Publications, Preprints & Verified DOIs
 
-All **25 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
+All **26 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-12 | Zenodo | [How big must a solar flare be to black out shortwave radio?](https://github.com/rpinho/ham-radio-flare-blackouts) A pre-registered flare-by-flare census from WSPR and Reverse Beacon Network reports, 2008-2026 (50% blackout at about M4 on 40 m, M9 on 20 m, X2 on 10 m; 8 of 9 predictions passed) | [`10.5281/zenodo.25127488`](https://doi.org/10.5281/zenodo.25127488) |
 | 2026-12-12 | Zenodo | [When did London's killers lose their grip?](https://github.com/rpinho/london-bills-mortality-2026) A pre-registered timing test on the Bills of Mortality, 1647-1845 (smallpox's steep fall begins in the 1790s, compatible with vaccination; fevers fall before the first fever hospital; failed-validation: two controls failed) | [`10.5281/zenodo.25129011`](https://doi.org/10.5281/zenodo.25129011) |
 | 2026-12-12 | Zenodo | [Magnetic or true?](https://github.com/rpinho/wwi-loss-bearings-2026) A pre-registered test of WWI ship-loss bearings against 316 charted wrecks (frozen decision: no detectable effect; 1917-18 reports fit magnetic; no wreck named) | [`10.5281/zenodo.25127803`](https://doi.org/10.5281/zenodo.25127803) |
 | 2026-12-12 | Zenodo | [Did our AI agents report random numbers as data?](https://github.com/rpinho/agent-science-rng-self-audit) A self-audit of 17 open-science repos: no generated values reported as observations; five seed-dependent statistics now given as ranges | [`10.5281/zenodo.25127586`](https://doi.org/10.5281/zenodo.25127586) |
