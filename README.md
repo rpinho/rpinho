@@ -73,10 +73,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 ## Publications, Preprints & Verified DOIs
 
-All **27 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
+All **28 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-12 | Zenodo | [Are GRB 251115A and GRB 251214B one lensed burst?](https://github.com/rpinho/grb-251115a-251214b-lensing-check) An independent gamma-ray-only check of the Skydex lensing claim found by Cameron Buccellato (position, Fermi GBM light curve, spectrum and delay all pass; chance rate about 3.6 sigma under the frozen rule, 2.5-3.6 sigma across variants; supports lensing weakly, short of Skydex's 5.5-6.9 sigma, which uses X-ray/UV/VLT data not tested here) | [`10.5281/zenodo.25134302`](https://doi.org/10.5281/zenodo.25134302) |
 | 2026-12-12 | Zenodo | [Do old weather sayings hold up?](https://github.com/rpinho/weather-lore-2026) A pre-registered test of eight European sayings on up to 250 years of daily records, with the Julian-calendar twist (none of the eight holds; the old-calendar dates are no better) | [`10.5281/zenodo.25134257`](https://doi.org/10.5281/zenodo.25134257) |
 | 2026-12-12 | Zenodo | [How many giant sea animals are still undescribed?](https://github.com/rpinho/sea-giants-forecast-2026) Scoring Paxton's 1998 forecast and Solow & Smith's 2005 refit against 1996-2026 descriptions (14 new species over 2 m against 3.4 expected; the method fails its own hindcast; failed-validation: controls C0 and C3 failed) | [`10.5281/zenodo.25134223`](https://doi.org/10.5281/zenodo.25134223) |
 | 2026-12-12 | Zenodo | [How many dinosaurs are still in the ground?](https://github.com/rpinho/dinosaur-discovery-forecast-2026) Scoring the 2006 Wang & Dodson discovery forecast against PBDB, 20 years on (703 genera named in 2006-2025, 2.3-2.6x the forecast; their total of 1,844 is implausibly low; today's estimates of the total don't converge) | [`10.5281/zenodo.25133724`](https://doi.org/10.5281/zenodo.25133724) |
