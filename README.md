@@ -71,10 +71,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 ## Publications, Preprints & Verified DOIs
 
-All **22 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
+All **23 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-12 | Zenodo | [River Shadow](https://github.com/rpinho/river-shadow) · Identifying the 2017 and 2024 eclipse dates from USGS stream temperatures with local peak times supplied | [`10.5281/zenodo.25125212`](https://doi.org/10.5281/zenodo.25125212) |
 | 2026-12-11 | Zenodo | Candidate polyester hydrolases in marine sediment and soil metagenomes: pre-registered PETase/cutinase-family candidates from 23.5 million MGnify proteins (v2, candidates, not assayed) | [`10.5281/zenodo.25108261`](https://doi.org/10.5281/zenodo.25108261) |
 | 2026-12-11 | Zenodo | Gaia DR4 dark-companion claims on Skydex: a scorecard of 84 WD/NS/BH claims (36 survive the amended battery, 19 with the type secure; v1.0.1) | [`10.5281/zenodo.25108959`](https://doi.org/10.5281/zenodo.25108959) |
 | 2026-12-11 | Zenodo | Gaia DR4 'On/Off' and high-latitude dusty dippers: an all-sky search and one new candidate (release v3.2.1) | [`10.5281/zenodo.25106970`](https://doi.org/10.5281/zenodo.25106970) |
