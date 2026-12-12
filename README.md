@@ -73,10 +73,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 ## Publications, Preprints & Verified DOIs
 
-All **29 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
+All **30 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-12 | Zenodo | [Does rain follow big bombing raids?](https://github.com/rpinho/rain-after-bombing-raids) A pre-registered, matched daily test of the 1871 "rain follows battles" belief on WWII raids (THOR) against downwind and upwind station rain (inconclusive, underpowered: downwind -20%, upwind -13%, no excess downwind) | [`10.5281/zenodo.25134832`](https://doi.org/10.5281/zenodo.25134832) |
 | 2026-12-12 | Zenodo | [Is the Bermuda Triangle more dangerous per ship?](https://github.com/rpinho/bermuda-triangle-shipping-2026) A pre-registered test of US Coast Guard freight and tank-ship casualties (2002-13) per unit of a shipping-intensity index, against 79 equal-area boxes (inconclusive: rate ratio 0.48, conservative CI 0.02-12.5; failed-validation: controls C1 and C2 failed) | [`10.5281/zenodo.25134699`](https://doi.org/10.5281/zenodo.25134699) |
 | 2026-12-12 | Zenodo | [Are GRB 251115A and GRB 251214B one lensed burst?](https://github.com/rpinho/grb-251115a-251214b-lensing-check) An independent gamma-ray-only check of the Skydex lensing claim found by Cameron Buccellato (position, Fermi GBM light curve, spectrum and delay all pass; chance rate about 3.6 sigma under the frozen rule, 2.5-3.6 sigma across variants; supports lensing weakly, short of Skydex's 5.5-6.9 sigma, which uses X-ray/UV/VLT data not tested here) | [`10.5281/zenodo.25134302`](https://doi.org/10.5281/zenodo.25134302) |
 | 2026-12-12 | Zenodo | [Do old weather sayings hold up?](https://github.com/rpinho/weather-lore-2026) A pre-registered test of eight European sayings on up to 250 years of daily records, with the Julian-calendar twist (none of the eight holds; the old-calendar dates are no better) | [`10.5281/zenodo.25134257`](https://doi.org/10.5281/zenodo.25134257) |
