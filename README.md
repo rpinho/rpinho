@@ -73,10 +73,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 ## Publications, Preprints & Verified DOIs
 
-All **26 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
+All **27 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-12 | Zenodo | [Do old weather sayings hold up?](https://github.com/rpinho/weather-lore-2026) A pre-registered test of eight European sayings on up to 250 years of daily records, with the Julian-calendar twist (none of the eight holds; the old-calendar dates are no better) | [`10.5281/zenodo.25134257`](https://doi.org/10.5281/zenodo.25134257) |
 | 2026-12-12 | Zenodo | [How many giant sea animals are still undescribed?](https://github.com/rpinho/sea-giants-forecast-2026) Scoring Paxton's 1998 forecast and Solow & Smith's 2005 refit against 1996-2026 descriptions (14 new species over 2 m against 3.4 expected; the method fails its own hindcast; failed-validation: controls C0 and C3 failed) | [`10.5281/zenodo.25134223`](https://doi.org/10.5281/zenodo.25134223) |
 | 2026-12-12 | Zenodo | [How many dinosaurs are still in the ground?](https://github.com/rpinho/dinosaur-discovery-forecast-2026) Scoring the 2006 Wang & Dodson discovery forecast against PBDB, 20 years on (703 genera named in 2006-2025, 2.3-2.6x the forecast; their total of 1,844 is implausibly low; today's estimates of the total don't converge) | [`10.5281/zenodo.25133724`](https://doi.org/10.5281/zenodo.25133724) |
 | 2026-12-12 | Zenodo | [How big must a solar flare be to black out shortwave radio?](https://github.com/rpinho/ham-radio-flare-blackouts) A pre-registered flare-by-flare census from WSPR and Reverse Beacon Network reports, 2008-2026 (50% blackout at about M4 on 40 m, M9 on 20 m, X2 on 10 m; 8 of 9 predictions passed) | [`10.5281/zenodo.25127488`](https://doi.org/10.5281/zenodo.25127488) |
