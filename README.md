@@ -77,6 +77,7 @@ All **25 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-12 | Zenodo | [When did London's killers lose their grip?](https://github.com/rpinho/london-bills-mortality-2026) A pre-registered timing test on the Bills of Mortality, 1647-1845 (smallpox's steep fall begins in the 1790s, compatible with vaccination; fevers fall before the first fever hospital; failed-validation: two controls failed) | [`10.5281/zenodo.25129011`](https://doi.org/10.5281/zenodo.25129011) |
 | 2026-12-12 | Zenodo | [Magnetic or true?](https://github.com/rpinho/wwi-loss-bearings-2026) A pre-registered test of WWI ship-loss bearings against 316 charted wrecks (frozen decision: no detectable effect; 1917-18 reports fit magnetic; no wreck named) | [`10.5281/zenodo.25127803`](https://doi.org/10.5281/zenodo.25127803) |
 | 2026-12-12 | Zenodo | [Did our AI agents report random numbers as data?](https://github.com/rpinho/agent-science-rng-self-audit) A self-audit of 17 open-science repos: no generated values reported as observations; five seed-dependent statistics now given as ranges | [`10.5281/zenodo.25127586`](https://doi.org/10.5281/zenodo.25127586) |
 | 2026-12-12 | Zenodo | [River Shadow](https://github.com/rpinho/river-shadow) · Identifying the 2017 and 2024 eclipse dates from USGS stream temperatures with local peak times supplied | [`10.5281/zenodo.25125212`](https://doi.org/10.5281/zenodo.25125212) |
