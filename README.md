@@ -73,10 +73,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 ## Publications, Preprints & Verified DOIs
 
-All **31 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
+All **32 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-12 | Zenodo | [Deep dimmers from the ground](https://github.com/rpinho/deep-dimmers-ztf-2026) A ZTF DR23 search of 7.57 billion rows for stars that fade by at least 1 mag for weeks to years, with Gaia DR4 vetting, controls and injection tests (one new candidate: Gaia DR4 1842873159934811136, flat in 2014-2020 and fading by up to 2.8 mag since 2021; nature undetermined, needs a spectrum) | [`10.5281/zenodo.25137508`](https://doi.org/10.5281/zenodo.25137508) |
 | 2026-12-12 | Zenodo | [Three Paradigma "Mapping the Universe" candidates: an independent check](https://github.com/rpinho/paradigma-candidates-check) A pre-registered check of three of the 20 astronomy candidates Paradigma released on 12-12 (B ellipsoidal binary: weakly challenged on one TESS sector, 0.9 sigma; C eclipsing white dwarf + M dwarf: already published by Cavalier et al. 2026, photometry reproduced; E halo white dwarf: inconclusive, all numbers agree but baseline short) | [`10.5281/zenodo.25137354`](https://doi.org/10.5281/zenodo.25137354) |
 | 2026-12-12 | Zenodo | [Does rain follow big bombing raids?](https://github.com/rpinho/rain-after-bombing-raids) A pre-registered, matched daily test of the 1871 "rain follows battles" belief on WWII raids (THOR) against downwind and upwind station rain (inconclusive, underpowered: downwind -20%, upwind -13%, no excess downwind) | [`10.5281/zenodo.25134832`](https://doi.org/10.5281/zenodo.25134832) |
 | 2026-12-12 | Zenodo | [Is the Bermuda Triangle more dangerous per ship?](https://github.com/rpinho/bermuda-triangle-shipping-2026) A pre-registered test of US Coast Guard freight and tank-ship casualties (2002-13) per unit of a shipping-intensity index, against 79 equal-area boxes (inconclusive: rate ratio 0.48, conservative CI 0.02-12.5; failed-validation: controls C1 and C2 failed) | [`10.5281/zenodo.25134699`](https://doi.org/10.5281/zenodo.25134699) |
