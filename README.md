@@ -73,10 +73,11 @@ Weeks use merge dates in UTC. The current week is partial.
 
 ## Publications, Preprints & Verified DOIs
 
-All **33 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
+All **34 published Zenodo records** (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0006-2744-2599)) and **11 published Hexagon math preprints**:
 
 | Date | Venue | Title | Permanent Link / DOI |
 | :--- | :--- | :--- | :--- |
+| 2026-12-12 | Zenodo | [Do 3I/ATLAS and ʻOumuamua need non-gravitational forces?](https://github.com/rpinho/interstellar-orbit-check) A pre-registered orbit check with four control objects (method gate failed on one comet); 3I's push is the size its outgassing predicts in a weak test; each 'artificial object' claim checked with numbers; nothing new about the objects | [`10.5281/zenodo.25140778`](https://doi.org/10.5281/zenodo.25140778) |
 | 2026-12-12 | Zenodo | [How often do PubMed Central papers share long verbatim passages with earlier work they don't credit?](https://github.com/rpinho/pmc-text-reuse-2026) An exploratory pre-registered screen of ~1M records, 2016-2026 (0.136% flagged; about 1 in 860 with an AI-positive top pair, not a calibrated plagiarism rate; biomedical journals about 2x the rest; no papers or authors named) | [`10.5281/zenodo.25139739`](https://doi.org/10.5281/zenodo.25139739) |
 | 2026-12-12 | Zenodo | [Deep dimmers from the ground](https://github.com/rpinho/deep-dimmers-ztf-2026) A ZTF DR23 search of 7.57 billion rows for stars that fade by at least 1 mag for weeks to years, with Gaia DR4 vetting, controls and injection tests (one new candidate: Gaia DR4 1842873159934811136, flat in 2014-2020 and fading by up to 2.8 mag since 2021; nature undetermined, needs a spectrum) | [`10.5281/zenodo.25137508`](https://doi.org/10.5281/zenodo.25137508) |
 | 2026-12-12 | Zenodo | [Three Paradigma "Mapping the Universe" candidates: an independent check](https://github.com/rpinho/paradigma-candidates-check) A pre-registered check of three of the 20 astronomy candidates Paradigma released on 12-12 (B ellipsoidal binary: weakly challenged on one TESS sector, 0.9 sigma; C eclipsing white dwarf + M dwarf: already published by Cavalier et al. 2026, photometry reproduced; E halo white dwarf: inconclusive, all numbers agree but baseline short) | [`10.5281/zenodo.25137354`](https://doi.org/10.5281/zenodo.25137354) |
