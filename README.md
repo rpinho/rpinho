@@ -21,32 +21,32 @@ Data engineer with a PhD in computational biology. I use AI agents (Gemini 4 Neo
 <!-- scorecard:start -->
 ## Scorecard (updated daily)
 
-Last updated 2026-12-12
+Last updated 2026-12-13
 
 Public PRs and issues authored by [rpinho](https://github.com/rpinho) outside repositories owned by rpinho.
 Merge rate = merged / (merged + closed unmerged). Repositories include PRs and issues.
 
 | Metric | Count |
 | :--- | ---: |
-| Merged | 300 |
+| Merged | 306 |
 | Repositories with a merge | 44 |
-| Merges in 30 days | 292 |
-| Merges in 7 days | 58 |
-| Total PRs | 1,551 |
-| Open | 957 |
+| Merges in 30 days | 298 |
+| Merges in 7 days | 50 |
+| Total PRs | 1,555 |
+| Open | 955 |
 | Closed unmerged | 294 |
-| Merge rate | 50.5% |
+| Merge rate | 51.0% |
 | Issues | 584 |
 | Distinct repositories | 143 |
 
 | Field | PRs | Merged | Open | Closed unmerged | Merge rate | Issues | Repos | Repos with merges | Merges 7d | Merges 30d |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Biology | 272 | 81 | 158 | 33 | 71.1% | 33 | 70 | 24 | 12 | 81 |
-| Math | 622 | 121 | 293 | 208 | 36.8% | 43 | 12 | 5 | 21 | 115 |
+| Biology | 272 | 81 | 158 | 33 | 71.1% | 33 | 70 | 24 | 10 | 81 |
+| Math | 623 | 124 | 291 | 208 | 37.3% | 43 | 12 | 5 | 22 | 118 |
 | Physics | 43 | 27 | 14 | 2 | 93.1% | 19 | 8 | 3 | 2 | 27 |
-| Chemistry | 84 | 37 | 26 | 21 | 63.8% | 20 | 19 | 6 | 10 | 37 |
+| Chemistry | 84 | 37 | 26 | 21 | 63.8% | 20 | 19 | 6 | 0 | 37 |
 | Astronomy | 42 | 15 | 22 | 5 | 75.0% | 1 | 9 | 2 | 5 | 15 |
-| Tools | 488 | 19 | 444 | 25 | 43.2% | 468 | 25 | 4 | 8 | 17 |
+| Tools | 491 | 22 | 444 | 25 | 46.8% | 468 | 25 | 4 | 11 | 20 |
 
 ![Cumulative merged pull requests by field](assets/cumulative.svg)
 
@@ -61,13 +61,13 @@ Weeks use merge dates in UTC. The current week is partial.
 | [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) | 44 |
 | [shaarena/shaarena](https://github.com/shaarena/shaarena) | 25 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | 24 |
+| [edemaine/topp](https://github.com/edemaine/topp) | 22 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | 20 |
-| [edemaine/topp](https://github.com/edemaine/topp) | 19 |
 | [PatWalters/useful_rdkit_utils](https://github.com/PatWalters/useful_rdkit_utils) | 19 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | 15 |
 | [open-reaction-database/ord-schema](https://github.com/open-reaction-database/ord-schema) | 12 |
+| [macrogrants/skydex](https://github.com/macrogrants/skydex) | 11 |
 | [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | 10 |
-| [1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures) | 9 |
 
 <!-- scorecard:end -->
 
