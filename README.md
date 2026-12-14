@@ -1,4 +1,4 @@
-![Open science with AI agents. Five-star schematic, Antarctic seamount depth profiles and a predicted protein backbone.](assets/open-science-header.png)
+[![Open science with AI agents. Five-star schematic, Antarctic seamount depth profiles and a predicted protein backbone. x.com/rpinho_sci](assets/open-science-header.png)](https://x.com/rpinho_sci)
 
 # Ricardo Pinho
 
