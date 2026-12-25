@@ -24,32 +24,32 @@ Data engineer with a PhD in computational biology. I use AI agents (Gemini 4 Neo
 <!-- scorecard:start -->
 ## Scorecard (updated daily)
 
-Last updated 2026-12-24
+Last updated 2026-12-25
 
 Public PRs and issues authored by [rpinho](https://github.com/rpinho) outside repositories owned by rpinho.
 Merge rate = merged / (merged + closed unmerged). Repositories include PRs and issues.
 
 | Metric | Count |
 | :--- | ---: |
-| Merged | 425 |
+| Merged | 426 |
 | Repositories with a merge | 55 |
-| Merges in 30 days | 371 |
-| Merges in 7 days | 61 |
+| Merges in 30 days | 367 |
+| Merges in 7 days | 58 |
 | Total PRs | 1,580 |
-| Open | 845 |
-| Closed unmerged | 310 |
-| Merge rate | 57.8% |
+| Open | 842 |
+| Closed unmerged | 312 |
+| Merge rate | 57.7% |
 | Issues | 588 |
 | Distinct repositories | 155 |
 
 | Field | PRs | Merged | Open | Closed unmerged | Merge rate | Issues | Repos | Repos with merges | Merges 7d | Merges 30d |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Biology | 272 | 99 | 138 | 35 | 73.9% | 33 | 70 | 28 | 14 | 80 |
-| Math | 624 | 176 | 240 | 208 | 45.8% | 42 | 11 | 5 | 16 | 164 |
-| Physics | 43 | 27 | 14 | 2 | 93.1% | 19 | 8 | 3 | 0 | 13 |
-| Chemistry | 84 | 37 | 26 | 21 | 63.8% | 20 | 19 | 6 | 0 | 35 |
+| Biology | 272 | 100 | 137 | 35 | 74.1% | 33 | 70 | 28 | 15 | 79 |
+| Math | 624 | 176 | 240 | 208 | 45.8% | 42 | 11 | 5 | 12 | 164 |
+| Physics | 43 | 27 | 14 | 2 | 93.1% | 19 | 8 | 3 | 0 | 12 |
+| Chemistry | 84 | 37 | 26 | 21 | 63.8% | 20 | 19 | 6 | 0 | 33 |
 | Astronomy | 43 | 18 | 15 | 10 | 64.3% | 1 | 9 | 3 | 1 | 13 |
-| Tools | 514 | 68 | 412 | 34 | 66.7% | 473 | 38 | 10 | 30 | 66 |
+| Tools | 514 | 68 | 410 | 36 | 65.4% | 473 | 38 | 10 | 30 | 66 |
 
 ![Cumulative merged pull requests by field](assets/cumulative.svg)
 
