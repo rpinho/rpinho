@@ -33,32 +33,32 @@ Data engineer with a PhD in computational biology. I use AI agents (Gemini 4 Neo
 <!-- scorecard:start -->
 ## Scorecard (updated daily)
 
-Last updated 2026-12-28
+Last updated 2026-12-29
 
 Public PRs and issues authored by [rpinho](https://github.com/rpinho) outside repositories owned by rpinho.
 Merge rate = merged / (merged + closed unmerged). Repositories include PRs and issues.
 
 | Metric | Count |
 | :--- | ---: |
-| Merged | 477 |
+| Merged | 479 |
 | Repositories with a merge | 55 |
-| Merges in 30 days | 372 |
-| Merges in 7 days | 96 |
+| Merges in 30 days | 345 |
+| Merges in 7 days | 86 |
 | Total PRs | 1,592 |
-| Open | 803 |
+| Open | 801 |
 | Closed unmerged | 312 |
-| Merge rate | 60.5% |
+| Merge rate | 60.6% |
 | Issues | 588 |
 | Distinct repositories | 155 |
 
 | Field | PRs | Merged | Open | Closed unmerged | Merge rate | Issues | Repos | Repos with merges | Merges 7d | Merges 30d |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Biology | 272 | 101 | 136 | 35 | 74.3% | 33 | 70 | 28 | 6 | 62 |
-| Math | 636 | 226 | 202 | 208 | 52.1% | 42 | 11 | 5 | 61 | 193 |
+| Biology | 272 | 101 | 136 | 35 | 74.3% | 33 | 70 | 28 | 6 | 56 |
+| Math | 636 | 228 | 200 | 208 | 52.3% | 42 | 11 | 5 | 62 | 172 |
 | Physics | 43 | 27 | 14 | 2 | 93.1% | 19 | 8 | 3 | 0 | 11 |
 | Chemistry | 84 | 37 | 26 | 21 | 63.8% | 20 | 19 | 6 | 0 | 33 |
 | Astronomy | 43 | 18 | 15 | 10 | 64.3% | 1 | 9 | 3 | 0 | 8 |
-| Tools | 514 | 68 | 410 | 36 | 65.4% | 473 | 38 | 10 | 29 | 65 |
+| Tools | 514 | 68 | 410 | 36 | 65.4% | 473 | 38 | 10 | 18 | 65 |
 
 ![Cumulative merged pull requests by field](assets/cumulative.svg)
 
@@ -71,8 +71,8 @@ Weeks use merge dates in UTC. The current week is partial.
 | Repository | Merged PRs |
 | :--- | ---: |
 | [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) | 111 |
-| [edemaine/topp](https://github.com/edemaine/topp) | 45 |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | 35 |
+| [edemaine/topp](https://github.com/edemaine/topp) | 46 |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | 36 |
 | [macrogrants/skydex](https://github.com/macrogrants/skydex) | 26 |
 | [jmschrei/auto-optimize](https://github.com/jmschrei/auto-optimize) | 25 |
 | [shaarena/shaarena](https://github.com/shaarena/shaarena) | 25 |
