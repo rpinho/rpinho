@@ -37,32 +37,32 @@ _Last synced: 2026-12-30 UTC (automated 0-token check via `gh api` & Zenodo API)
 <!-- scorecard:start -->
 ## Scorecard (updated daily)
 
-Last updated 2026-12-30
+Last updated 2026-12-31
 
 Public PRs and issues authored by [rpinho](https://github.com/rpinho) outside repositories owned by rpinho.
 Merge rate = merged / (merged + closed unmerged). Repositories include PRs and issues.
 
 | Metric | Count |
 | :--- | ---: |
-| Merged | 521 |
+| Merged | 523 |
 | Repositories with a merge | 57 |
-| Merges in 30 days | 386 |
-| Merges in 7 days | 121 |
-| Total PRs | 1,637 |
-| Open | 803 |
+| Merges in 30 days | 379 |
+| Merges in 7 days | 98 |
+| Total PRs | 1,638 |
+| Open | 802 |
 | Closed unmerged | 313 |
-| Merge rate | 62.5% |
+| Merge rate | 62.6% |
 | Issues | 588 |
 | Distinct repositories | 157 |
 
 | Field | PRs | Merged | Open | Closed unmerged | Merge rate | Issues | Repos | Repos with merges | Merges 7d | Merges 30d |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Biology | 272 | 101 | 135 | 36 | 73.7% | 33 | 70 | 28 | 2 | 56 |
-| Math | 642 | 232 | 202 | 208 | 52.7% | 42 | 11 | 5 | 63 | 176 |
+| Biology | 272 | 101 | 135 | 36 | 73.7% | 33 | 70 | 28 | 2 | 52 |
+| Math | 642 | 233 | 201 | 208 | 52.8% | 42 | 11 | 5 | 57 | 175 |
 | Physics | 43 | 27 | 14 | 2 | 93.1% | 19 | 8 | 3 | 0 | 11 |
 | Chemistry | 84 | 37 | 26 | 21 | 63.8% | 20 | 19 | 6 | 0 | 33 |
 | Astronomy | 43 | 18 | 15 | 10 | 64.3% | 1 | 9 | 3 | 0 | 8 |
-| Tools | 553 | 106 | 411 | 36 | 74.6% | 473 | 40 | 12 | 56 | 102 |
+| Tools | 554 | 107 | 411 | 36 | 74.8% | 473 | 40 | 12 | 39 | 100 |
 
 ![Cumulative merged pull requests by field](assets/cumulative.svg)
 
@@ -76,13 +76,13 @@ Weeks use merge dates in UTC. The current week is partial.
 | :--- | ---: |
 | [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) | 111 |
 | [edemaine/topp](https://github.com/edemaine/topp) | 46 |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | 40 |
-| [WoshuaJolk/skydex](https://github.com/WoshuaJolk/skydex) | 40 |
+| [dexes-org/skydex](https://github.com/dexes-org/skydex) | 41 |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | 41 |
 | [jmschrei/auto-optimize](https://github.com/jmschrei/auto-optimize) | 25 |
 | [shaarena/shaarena](https://github.com/shaarena/shaarena) | 25 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | 20 |
 | [PatWalters/useful_rdkit_utils](https://github.com/PatWalters/useful_rdkit_utils) | 19 |
-| [WoshuaJolk/earthdex](https://github.com/WoshuaJolk/earthdex) | 16 |
+| [dexes-org/earthdex](https://github.com/dexes-org/earthdex) | 16 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | 15 |
 
 <!-- scorecard:end -->
