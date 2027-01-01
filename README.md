@@ -37,32 +37,32 @@ _Last synced: 2026-12-30 UTC (automated 0-token check via `gh api` & Zenodo API)
 <!-- scorecard:start -->
 ## Scorecard (updated daily)
 
-Last updated 2026-12-31
+Last updated 2027-01-01
 
 Public PRs and issues authored by [rpinho](https://github.com/rpinho) outside repositories owned by rpinho.
 Merge rate = merged / (merged + closed unmerged). Repositories include PRs and issues.
 
 | Metric | Count |
 | :--- | ---: |
-| Merged | 523 |
+| Merged | 524 |
 | Repositories with a merge | 57 |
-| Merges in 30 days | 379 |
+| Merges in 30 days | 353 |
 | Merges in 7 days | 98 |
 | Total PRs | 1,638 |
-| Open | 802 |
-| Closed unmerged | 313 |
-| Merge rate | 62.6% |
+| Open | 799 |
+| Closed unmerged | 315 |
+| Merge rate | 62.5% |
 | Issues | 588 |
 | Distinct repositories | 157 |
 
 | Field | PRs | Merged | Open | Closed unmerged | Merge rate | Issues | Repos | Repos with merges | Merges 7d | Merges 30d |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Biology | 272 | 101 | 135 | 36 | 73.7% | 33 | 70 | 28 | 2 | 52 |
-| Math | 642 | 233 | 201 | 208 | 52.8% | 42 | 11 | 5 | 57 | 175 |
+| Biology | 272 | 101 | 135 | 36 | 73.7% | 33 | 70 | 28 | 1 | 41 |
+| Math | 642 | 234 | 199 | 209 | 52.8% | 42 | 11 | 5 | 58 | 167 |
 | Physics | 43 | 27 | 14 | 2 | 93.1% | 19 | 8 | 3 | 0 | 11 |
-| Chemistry | 84 | 37 | 26 | 21 | 63.8% | 20 | 19 | 6 | 0 | 33 |
+| Chemistry | 84 | 37 | 26 | 21 | 63.8% | 20 | 19 | 6 | 0 | 26 |
 | Astronomy | 43 | 18 | 15 | 10 | 64.3% | 1 | 9 | 3 | 0 | 8 |
-| Tools | 554 | 107 | 411 | 36 | 74.8% | 473 | 40 | 12 | 39 | 100 |
+| Tools | 554 | 107 | 410 | 37 | 74.3% | 473 | 40 | 12 | 39 | 100 |
 
 ![Cumulative merged pull requests by field](assets/cumulative.svg)
 
@@ -75,7 +75,7 @@ Weeks use merge dates in UTC. The current week is partial.
 | Repository | Merged PRs |
 | :--- | ---: |
 | [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) | 111 |
-| [edemaine/topp](https://github.com/edemaine/topp) | 46 |
+| [edemaine/topp](https://github.com/edemaine/topp) | 47 |
 | [dexes-org/skydex](https://github.com/dexes-org/skydex) | 41 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | 41 |
 | [jmschrei/auto-optimize](https://github.com/jmschrei/auto-optimize) | 25 |
