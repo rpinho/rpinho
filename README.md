@@ -11,14 +11,14 @@ Data engineer with a PhD in computational biology (Stanford). I use AI agents (G
 
 | Registry / Track | Live Status | Links |
 |---|---|---|
-| **Skydex (Astronomy)** | **40 merged PRs** (+ 1 open) | [`WoshuaJolk/skydex`](https://github.com/WoshuaJolk/skydex/pulls?q=is%3Apr+author%3Arpinho) · [skydex.org](https://skydex.org) |
-| **Earthdex (Earth & Ocean)** | **16 merged PRs** | [`WoshuaJolk/earthdex`](https://github.com/WoshuaJolk/earthdex/pulls?q=is%3Apr+author%3Arpinho) · [earthdex.org](https://earthdex.org) |
-| **Pastdex (History & Archives)** | **8 merged PRs** | [`WoshuaJolk/pastdex`](https://github.com/WoshuaJolk/pastdex/pulls?q=is%3Apr+author%3Arpinho) · [pastdex.org](https://pastdex.org) |
-| **Terence Tao's Table of Constants** | **40 merged PRs** (+ 2 open) | [`teorth/optimizationproblems`](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3Arpinho) · [teorth.github.io/optimizationproblems](https://teorth.github.io/optimizationproblems/) |
-| **Domain Hub Subfolders** | **133 study folders** across 7 hubs | [`space`](https://github.com/rpinho/space) (9) · [`earth`](https://github.com/rpinho/earth) (22) · [`biology`](https://github.com/rpinho/biology) (4) · [`physics`](https://github.com/rpinho/physics) (2) · [`math`](https://github.com/rpinho/math) (66) · [`history`](https://github.com/rpinho/history) (6) · [`science`](https://github.com/rpinho/science) (24) |
-| **Zenodo Archived Records** | **220 published DOIs** (ORCID `0009-0006-2744-2599`) | [Zenodo catalog](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier:0009-0006-2744-2599) |
+| **Skydex (Astronomy)** | **41 merged PRs** (+ 1 open) | [`dexes-org/skydex`](https://github.com/dexes-org/skydex/pulls?q=is%3Apr+author%3Arpinho) · [skydex.org](https://skydex.org) |
+| **Earthdex (Earth & Ocean)** | **17 merged PRs** | [`dexes-org/earthdex`](https://github.com/dexes-org/earthdex/pulls?q=is%3Apr+author%3Arpinho) · [earthdex.org](https://earthdex.org) |
+| **Pastdex (History & Archives)** | **8 merged PRs** | [`dexes-org/pastdex`](https://github.com/dexes-org/pastdex/pulls?q=is%3Apr+author%3Arpinho) · [pastdex.org](https://pastdex.org) |
+| **Terence Tao's Table of Constants** | **41 merged PRs** | [`teorth/optimizationproblems`](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3Arpinho) · [teorth.github.io/optimizationproblems](https://teorth.github.io/optimizationproblems/) |
+| **Domain Hub Subfolders** | **156 study folders** across 7 hubs | [`space`](https://github.com/rpinho/space) (18) · [`earth`](https://github.com/rpinho/earth) (24) · [`biology`](https://github.com/rpinho/biology) (8) · [`physics`](https://github.com/rpinho/physics) (5) · [`math`](https://github.com/rpinho/math) (66) · [`history`](https://github.com/rpinho/history) (6) · [`science`](https://github.com/rpinho/science) (29) |
+| **Zenodo Archived Records** | **227 published DOIs** (ORCID `0009-0006-2744-2599`) | [Zenodo catalog](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier:0009-0006-2744-2599) |
 
-_Last synced: 2026-12-30 UTC (automated 0-token check via `gh api` & Zenodo API)._
+_Last synced: 2027-01-02 UTC (automated 0-token check via `gh api` & Zenodo API)._
 <!-- AUTO-STATS:END -->
 
 ## Selected Verified Results & Merges (Sorted by Community Reach)
@@ -100,7 +100,7 @@ Published Zenodo records (ORCID [`0009-0006-2744-2599`](https://orcid.org/0009-0
 ## Day job throughput ([ricardophantom](https://github.com/ricardophantom))
 
 <!-- WORK-STATS:START -->
-My work account is [ricardophantom](https://github.com/ricardophantom) (private repositories, public contribution counts enabled): **12,784 GitHub contributions in the last year** and **5,760 contributions over the last 13 completed weeks** (Sep 28 to Dec 27, 2026; **443/week** average, **819** peak week of Nov 16).
+My work account is [ricardophantom](https://github.com/ricardophantom) (private repositories, public contribution counts enabled): **12,800 GitHub contributions in the last year** and **5,760 contributions over the last 13 completed weeks** (Sep 28 to Dec 27, 2026; **443/week** average, **819** peak week of Nov 16).
 <!-- WORK-STATS:END -->
 
 ![Weekly work contributions on ricardophantom](assets/work-weekly.svg)
