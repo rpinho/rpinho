@@ -37,7 +37,7 @@ _Last synced: 2026-12-30 UTC (automated 0-token check via `gh api` & Zenodo API)
 <!-- scorecard:start -->
 ## Scorecard (updated daily)
 
-Last updated 2027-01-01
+Last updated 2027-01-02
 
 Public PRs and issues authored by [rpinho](https://github.com/rpinho) outside repositories owned by rpinho.
 Merge rate = merged / (merged + closed unmerged). Repositories include PRs and issues.
@@ -46,8 +46,8 @@ Merge rate = merged / (merged + closed unmerged). Repositories include PRs and i
 | :--- | ---: |
 | Merged | 524 |
 | Repositories with a merge | 57 |
-| Merges in 30 days | 353 |
-| Merges in 7 days | 98 |
+| Merges in 30 days | 309 |
+| Merges in 7 days | 69 |
 | Total PRs | 1,638 |
 | Open | 799 |
 | Closed unmerged | 315 |
@@ -57,12 +57,12 @@ Merge rate = merged / (merged + closed unmerged). Repositories include PRs and i
 
 | Field | PRs | Merged | Open | Closed unmerged | Merge rate | Issues | Repos | Repos with merges | Merges 7d | Merges 30d |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Biology | 272 | 101 | 135 | 36 | 73.7% | 33 | 70 | 28 | 1 | 41 |
-| Math | 642 | 234 | 199 | 209 | 52.8% | 42 | 11 | 5 | 58 | 167 |
-| Physics | 43 | 27 | 14 | 2 | 93.1% | 19 | 8 | 3 | 0 | 11 |
-| Chemistry | 84 | 37 | 26 | 21 | 63.8% | 20 | 19 | 6 | 0 | 26 |
+| Biology | 272 | 101 | 135 | 36 | 73.7% | 33 | 70 | 28 | 1 | 38 |
+| Math | 642 | 234 | 199 | 209 | 52.8% | 42 | 11 | 5 | 29 | 148 |
+| Physics | 43 | 27 | 14 | 2 | 93.1% | 19 | 8 | 3 | 0 | 7 |
+| Chemistry | 84 | 37 | 26 | 21 | 63.8% | 20 | 19 | 6 | 0 | 12 |
 | Astronomy | 43 | 18 | 15 | 10 | 64.3% | 1 | 9 | 3 | 0 | 8 |
-| Tools | 554 | 107 | 410 | 37 | 74.3% | 473 | 40 | 12 | 39 | 100 |
+| Tools | 554 | 107 | 410 | 37 | 74.3% | 473 | 40 | 12 | 39 | 96 |
 
 ![Cumulative merged pull requests by field](assets/cumulative.svg)
 
